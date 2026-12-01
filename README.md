@@ -29,12 +29,12 @@ Designed for high precision, real-time latency (<16ms, 60 FPS), and accessibilit
 
 ##  Key Features
 
-- ** 3D Optical Hand Tracking**: 21 3D coordinates tracked in real time using MediaPipe Hands pipeline.
-- ** O(1) Exponential Moving Average (EMA) Smoothing**: Circular ring buffer to eliminate high-frequency hand tremors and micro-jitters without input lag.
-- ** Nova Voice Assistant**: Natural speech control engine with multi-threaded listening and instant OS-level system triggers.
-- ** Hybrid Cloud Authentication**: Enterprise Google OAuth 2.0 PKCE loopback authentication + Supabase Cloud PostgreSQL with seamless offline SQLite caching.
-- ** Glassmorphic Desktop GUI**: Modern dark-mode interface built with PyQt5, featuring live gesture visualizers, customizable sensitivities, and calibration telemetry.
-- ** Native Windows Executable**: Zero-dependency standalone build packaged via PyInstaller with hardware-accelerated webcam and audio pipelines.
+- **3D Optical Hand Tracking**: 21 3D coordinates tracked in real time using MediaPipe Hands pipeline.
+- **O(1) Exponential Moving Average (EMA) Smoothing**: Circular ring buffer to eliminate high-frequency hand tremors and micro-jitters without input lag.
+- **Nova Voice Assistant**: Natural speech control engine with multi-threaded listening and instant OS-level system triggers.
+- **Hybrid Cloud Authentication**: Enterprise Google OAuth 2.0 PKCE loopback authentication + Supabase Cloud PostgreSQL with seamless offline SQLite caching.
+- **Glassmorphic Desktop GUI**: Modern dark-mode interface built with PyQt5, featuring live gesture visualizers, customizable sensitivities, and calibration telemetry.
+- **Native Windows Executable**: Zero-dependency standalone build packaged via PyInstaller with hardware-accelerated webcam and audio pipelines.
 
 ---
 
