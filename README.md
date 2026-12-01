@@ -1,6 +1,9 @@
 # Aurevix
->>>>>>> origin/main
 ### AI-Powered Multimodal Gesture & Voice Control Interaction Platform
+
+<div align="center">
+
+  <img src="assets/logo.png" alt="Aurevix" width="220"/>
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![GUI Framework](https://img.shields.io/badge/GUI-PyQt5-green.svg?logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
@@ -9,8 +12,9 @@
 [![UN SDG](https://img.shields.io/badge/UN%20SDG-SDG%2010%20(Reduced%20Inequalities)-E5243B.svg)](https://sdgs.un.org/goals/goal10)
 [![License](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 
+</div>
 ---
-
+## Project Initiated: December 26, 2025
 ##  Overview
 
 **Aurevix** is an enterprise-grade, accessibility-first multimodal desktop interaction platform that replaces physical computer input peripherals (mouse and keyboard) with contactless **computer vision hand tracking** and **natural voice intelligence**.
