@@ -1,6 +1,6 @@
 # Aurevix 🌐
 ### AI-Powered Multimodal Gesture & Voice Control Interaction Platform
-
+[![Starred on StarSwap](https://www.fenriryt.me/badge/prathaaa8806)](https://www.fenriryt.me/u/prathaaa8806?ref=badge)
 
 
 <div align="center">
