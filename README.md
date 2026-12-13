@@ -1,27 +1,32 @@
-# Aurevix
+# Aurevix 🌐
 ### AI-Powered Multimodal Gesture & Voice Control Interaction Platform
+
+
 
 <div align="center">
 
   <img src="assets/logo.png" alt="Aurevix" width="220"/>
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![GUI Framework](https://img.shields.io/badge/GUI-PyQt5-green.svg?logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
+[![GUI Framework](https://img.shields.io/badge/GUI-PyQt5%20%7C%20PySide6-green.svg?logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
 [![Computer Vision](https://img.shields.io/badge/Vision-MediaPipe%20%7C%20OpenCV-orange.svg?logo=opencv&logoColor=white)](https://developers.google.com/mediapipe)
 [![Cloud Backend](https://img.shields.io/badge/Cloud-Supabase%20PostgreSQL-3ECF8E.svg?logo=supabase&logoColor=white)](https://supabase.com/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000.svg?logo=vercel&logoColor=white)](https://aurevix-swart.vercel.app)
 [![UN SDG](https://img.shields.io/badge/UN%20SDG-SDG%2010%20(Reduced%20Inequalities)-E5243B.svg)](https://sdgs.un.org/goals/goal10)
 [![License](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 
-</div>
+<p align="center">
+  <img src="assets/aurevix_demo.gif" alt="Aurevix Multimodal Interaction Showcase" width="100%" />
+</p>
 
 ---
+
 ## Project Initiated: December 26, 2025
 ##  Overview
 
 **Aurevix** is an enterprise-grade, accessibility-first multimodal desktop interaction platform that replaces physical computer input peripherals (mouse and keyboard) with contactless **computer vision hand tracking** and **natural voice intelligence**.
 
 Designed for high precision, real-time latency (<16ms, 60 FPS), and accessibility, Aurevix combines Google MediaPipe's 21 3D hand landmarks, speech recognition, and an ergonomic GUI with hybrid cloud-local data persistence via Supabase PostgreSQL and SQLite.
-
 > **Primary UN Sustainable Development Goal:**  
 > **SDG 10: Reduced Inequalities (Target 10.2)** — Providing assistive human-computer interaction for individuals with motor disabilities, arthritis, tremors, or physical limitations to ensure equal digital workspace accessibility.
 
@@ -166,6 +171,7 @@ The platform utilizes a structured relational database with Row Level Security (
 - `device_telemetry`: Hardware and camera performance diagnostics.
 
 Execute `supabase_schema.sql` in the Supabase SQL Editor to initialize all tables and triggers automatically.
+
 
 ---
 
